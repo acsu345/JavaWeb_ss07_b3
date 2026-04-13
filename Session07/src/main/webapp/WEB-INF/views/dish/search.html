@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<h2>Tìm kiếm món</h2>
+
+<form>
+
+  <label>Nhóm món:</label>
+  <select name="categoryId">
+    <option value="">--Chọn--</option>
+    <option th:each="c : ${categories}"
+            th:value="${c.id}"
+            th:text="${c.name}">
+    </option>
+  </select>
+
+</form>
+
+</body>
+</html>
